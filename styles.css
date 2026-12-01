@@ -204,6 +204,7 @@ html[data-theme="light"] .portrait-frame{box-shadow:12px 12px 0 #d8dce0}
 @media(max-width:760px){
   .hero-kicker{grid-column:1/-1;grid-row:1;margin:0 0 5px;font-size:10px}
   .hero h1{grid-row:2}
+  .hero h1 em{color:inherit;-webkit-text-stroke:0;text-stroke:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
   .hero-lead{grid-row:3}
   .portrait-frame{grid-row:3}
   .hero-actions{grid-row:4}
