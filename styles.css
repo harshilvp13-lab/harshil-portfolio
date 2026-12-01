@@ -175,3 +175,41 @@ html[data-theme="light"] .hero-base{border-color:rgba(0,0,0,.2)}
   .hero-wrap{padding-top:106px}
   .hero-actions{gap:16px}
 }
+
+/* Type carries the visual identity without decorative illustrations. */
+.hero-kicker{margin:0 0 24px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#aeb3b9}
+.hero-kicker span{display:inline-block;margin-inline:12px;color:#6f767d}
+.hero h1{line-height:.98}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.4px #fff;text-stroke:1.4px #fff;transition:color .22s ease,-webkit-text-stroke-color .22s ease}
+.hero h1:hover em{color:#fff;-webkit-text-stroke-color:#fff}
+.section h2{position:relative;padding-top:24px}
+.section h2::before{content:"";position:absolute;top:0;left:0;width:46px;height:2px;background:currentColor;opacity:.75}
+.project-index{font-size:24px;line-height:1;font-weight:500;letter-spacing:-.06em}
+.project{transition:background .18s ease}
+.project h3{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.project-terms span{display:inline-block;border:1px solid rgba(255,255,255,.25);padding:7px 9px}
+.project-terms span+span:before{content:none}
+.portrait-frame{box-shadow:12px 12px 0 #25282d}
+html[data-theme="light"] .hero-kicker{color:#555c63}
+html[data-theme="light"] .hero-kicker span{color:#8a9096}
+html[data-theme="light"] .hero h1 em{-webkit-text-stroke-color:#111316}
+html[data-theme="light"] .hero h1:hover em{color:#111316}
+html[data-theme="light"] .project-terms span{border-color:rgba(0,0,0,.24)}
+html[data-theme="light"] .portrait-frame{box-shadow:12px 12px 0 #d8dce0}
+@media(hover:hover) and (pointer:fine){
+  .project:hover{background:rgba(255,255,255,.035)}
+  .project:hover h3{transform:translateX(6px)}
+  html[data-theme="light"] .project:hover{background:rgba(0,0,0,.035)}
+}
+@media(max-width:760px){
+  .hero-kicker{grid-column:1/-1;grid-row:1;margin:0 0 5px;font-size:10px}
+  .hero h1{grid-row:2}
+  .hero-lead{grid-row:3}
+  .portrait-frame{grid-row:3}
+  .hero-actions{grid-row:4}
+  .hero-base{grid-row:5}
+  .project-index{font-size:17px}
+  .portrait-frame{box-shadow:7px 7px 0 #25282d}
+  html[data-theme="light"] .portrait-frame{box-shadow:7px 7px 0 #d8dce0}
+}
+@media(prefers-reduced-motion:reduce){.hero h1 em,.project,.project h3{transition:none}}

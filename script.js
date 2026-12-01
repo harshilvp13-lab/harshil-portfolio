@@ -21,7 +21,8 @@ themeToggle.addEventListener('click', () => {
 if (window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
   intro.from('.nav', { opacity: 0, y: -12, duration: .5 })
-    .from('.hero h1 span', { opacity: 0, y: 34, duration: .7, stagger: .08 }, '-=.2')
+    .from('.hero-kicker', { opacity: 0, y: 10, duration: .4 }, '-=.2')
+    .from('.hero h1 span', { opacity: 0, y: 34, duration: .7, stagger: .08 }, '-=.3')
     .from('.hero-lead, .hero-actions', { opacity: 0, y: 12, duration: .52, stagger: .06 }, '-=.38')
     .from('.portrait-frame img', { scale: 1.05, duration: 1.1 }, 0);
 
