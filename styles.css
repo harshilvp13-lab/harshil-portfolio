@@ -104,3 +104,25 @@ html[data-theme="light"] .portrait-frame{background:#fff}
   .hero-lead{font-size:14px;line-height:1.5}
   .portrait-frame{width:100%;height:auto}
 }
+
+/* Quiet tonal surfaces give each section its own place. */
+.nav::before{content:"";position:absolute;z-index:-1;top:0;left:50%;width:100vw;height:100%;transform:translateX(-50%);background:#181a1d;border-bottom:1px solid #303338}
+.projects{background:#141619}
+.skills{background:#1b1d21}
+.statement{background:#111316}
+.closing{background:#1b1d21}
+.project-list,.project,.education,.skills-columns>div,.footer-bottom{border-color:rgba(255,255,255,.22)}
+.meta,.project-index{color:#c5c8cc}
+.theme-toggle{border-color:#6e7278}
+
+html[data-theme="light"] .nav::before{background:#e9ebed;border-color:#cbd0d4}
+html[data-theme="light"] .projects{background:#f0f1f2;color:#111316}
+html[data-theme="light"] .skills{background:#e8eaec;color:#111316}
+html[data-theme="light"] .statement{background:#f5f6f7;color:#111316}
+html[data-theme="light"] .closing{background:#22252a;color:#f8f8f8}
+html[data-theme="light"] .closing .footer-main p,html[data-theme="light"] .closing .footer-bottom{color:#c5c9ce}
+html[data-theme="light"] .closing .footer-bottom{border-color:#565b61}
+html[data-theme="light"] .closing .social-links a,html[data-theme="light"] .closing .footer-main h2 em{color:#f8f8f8}
+html[data-theme="light"] .closing .button-inverse{background:#f8f8f8;color:#22252a}
+html[data-theme="light"] .closing .button-inverse:hover{background:#d9dde0}
+html[data-theme="light"] .meta,html[data-theme="light"] .project-index{color:#555b62}
