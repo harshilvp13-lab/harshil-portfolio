@@ -247,9 +247,22 @@ html[data-theme="light"] .project-visual{background:#e1e4e7;border-color:#c2c7cc
   .hero-base span:nth-child(2){display:none}
   .project-body{display:flex;flex-direction:column;align-items:stretch;gap:16px}
   .project-body>p{margin:0}
-  .project-terms{order:4;margin:0}
+  .project-terms{order:4;margin:0;align-self:flex-start}
   .project-visual{order:3;min-height:0;width:100%;padding:12px}
   .project-visual svg{max-height:160px}
 }
 @media(max-width:420px){.hero-base span:last-child{max-width:160px}}
 @media(prefers-reduced-motion:reduce){.project-visual .wave-line{animation:none;stroke-dashoffset:0}}
+
+/* Compact information panels keep the lower half of the page designed. */
+.education{background:#171a1e;border:1px solid #3a3f45;padding:26px 28px;gap:11px}
+.skills-columns>div{background:#22252a;border:1px solid #41464c;padding:24px 22px;min-height:270px}
+.skills-columns .meta{display:block;padding-bottom:18px;border-bottom:1px solid #555b61}
+.skills-columns p{margin-top:20px}
+html[data-theme="light"] .education{background:#f0f1f2;border-color:#c9cdd1}
+html[data-theme="light"] .skills-columns>div{background:#f6f7f8;border-color:#c9cdd1}
+html[data-theme="light"] .skills-columns .meta{border-color:#d0d4d7}
+@media(max-width:760px){
+  .education{padding:22px}
+  .skills-columns>div{min-height:0;padding:22px}
+}
